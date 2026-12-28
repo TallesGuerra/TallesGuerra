@@ -13,11 +13,24 @@
 
 ### 👨‍💻 About Me
 
-Android Developer specializing in native app development with **Kotlin** and **Jetpack Compose**, with a solid background in full-stack development (**React / Node.js**).
+📱 Android Software Engineer focused on building modern native Android applications using Kotlin and Jetpack Compose.
 
-I build mobile solutions applying modern architectural patterns like **MVVM** and **Clean Architecture**, and my previous experience as a Full-Stack developer gives me a holistic view of the development cycle — from building robust **REST APIs** to integrating them into seamless mobile interfaces.
+My journey into software development started through personal projects and evolved into a strong passion for creating mobile experiences that solve real-world problems. I am continuously improving my Android development skills by applying industry best practices such as MVVM, Clean Architecture, Coroutines, and REST API integration.
+Currently, I am focused on the Android ecosystem while also contributing to production projects, which allows me to combine mobile development expertise with a broader understanding of software architecture and product development.
 
-Currently looking for my first opportunity as an **Android Developer** where I can contribute my logical thinking and full-stack background to build scalable, maintainable mobile apps.
+🛠️ Core Skills
+• Kotlin
+• Android SDK
+• Jetpack Compose
+• MVVM
+• Clean Architecture
+• Coroutines
+• Retrofit
+• Material 3
+• Firebase
+• Git & GitHub
+
+Additionally, I am familiar with Agile methodologies and collaborative development practices, working with Git-based workflows and iterative product delivery..
 
 ---
 
